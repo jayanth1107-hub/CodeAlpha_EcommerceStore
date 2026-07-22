@@ -1,0 +1,6 @@
+{
+  "name": "CodeAlpha_EcommerceStore",
+  "description": "A complete, premium Full-Stack E-Commerce web application featuring role-based authorization, inventory stock deductions, product search/filters, cart checkout flow, and live order tracking stats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
